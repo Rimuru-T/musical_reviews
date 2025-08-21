@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# Secrets
+kaggle.json
+
+# Data files
+data/
+
+# DBT artifacts
+dbt_project/target/
+dbt_project/dbt_modules/
+dbt_project/__pycache__/
+dbt_project/.user.yml
+
+# Airflow logs
+logs/
+airflow-webserver.pid
+airflow-scheduler.pid
+
+# Docker
+*.log
+*.pid
+*.db

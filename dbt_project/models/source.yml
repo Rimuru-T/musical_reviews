@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: my_postgres_source
+    database: music_reviews
+    schema: raw
+    tables:
+      - name: staging_reviews
+        description: "Raw data loaded from CSV file containing Amazon musical instrument reviews."

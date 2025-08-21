@@ -1,0 +1,20 @@
+name: 'music_reviews'
+version: '1.0'
+config-version: 2
+profile: 'music_reviews'
+
+model-paths: ["models"]
+
+
+models:
+  music_reviews:
+    +schema: ""
+    staging:
+      schema: raw
+      materialized: table
+    core:
+      schema: core
+      materialized: table
+    datamart:
+      schema: datamart
+      materialized: view
