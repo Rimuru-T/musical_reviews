@@ -43,12 +43,12 @@ music_reviews_project/
 ---
 
 ## ⚙️ Setup Instructions
-
 ### 1. Clone the repository
 
 ```bash
 git clone https://github.com/your-username/music_reviews_project.git
 cd music_reviews_project
+```
 
 ### 2. Create a .env file in the root directory
 
@@ -56,8 +56,12 @@ cd music_reviews_project
 
 Download the Musical Instruments reviews dataset from Amazon Review Data and place it as:
 
+```bash
 /data/Musical_Instruments_reviews.csv
+```
 
 ### 4. Start the services
 
+```bash
 docker-compose up --build
+```
